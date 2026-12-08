@@ -1,3 +1,1 @@
-# echopsudo.github.io
-
-HELLO WORLD
+linux
